@@ -292,557 +292,398 @@
   "timetable": {
     "Monday": [
       {
-        "id": "b_c79fef1fc93a",
+        "id": "b_a1b2c3d4e501",
         "start": "06:00",
         "end": "08:00",
-        "activity": "Path + Breakfast"
+        "activity": "Path"
       },
       {
-        "id": "b_383d0681db4a",
+        "id": "b_a1b2c3d4e502",
         "start": "08:00",
-        "end": "11:00",
-        "activity": "UPSC Prep"
-      },
-      {
-        "id": "b_0e4d1cff08bd",
-        "start": "11:00",
-        "end": "12:00",
-        "activity": "Lec-EE370"
-      },
-      {
-        "id": "b_e84d86bb8f14",
-        "start": "12:00",
-        "end": "13:00",
-        "activity": "Lec-EE200"
-      },
-      {
-        "id": "b_726ae1e8ee37",
-        "start": "13:00",
-        "end": "14:00",
-        "activity": "Lunch"
-      },
-      {
-        "id": "b_ca240e15b8c7",
-        "start": "14:00",
-        "end": "15:15",
-        "activity": "Lec-CS350"
-      },
-      {
-        "id": "b_f73360d7d857",
-        "start": "15:15",
-        "end": "15:30",
-        "activity": "Transition"
-      },
-      {
-        "id": "b_0fdba44ea1bf",
-        "start": "15:30",
-        "end": "17:00",
-        "activity": "Lec-CS778"
-      },
-      {
-        "id": "b_e61f8471f2b5",
-        "start": "17:00",
-        "end": "18:00",
-        "activity": "Lec-PHI441"
-      },
-      {
-        "id": "b_07b837c53c06",
-        "start": "18:00",
-        "end": "19:00",
-        "activity": "Relax and Exercise"
-      },
-      {
-        "id": "b_cea4b76cd878",
-        "start": "19:00",
-        "end": "20:30",
-        "activity": "Path + G.S."
-      },
-      {
-        "id": "b_a6b418bfcc15",
-        "start": "20:30",
-        "end": "22:30",
-        "activity": "Current Affairs"
-      },
-      {
-        "id": "b_09891fcdccc8",
-        "start": "22:30",
-        "end": "23:45",
-        "activity": "UPSC Prep"
-      },
-      {
-        "id": "b_43fc4f9a12ae",
-        "start": "23:45",
-        "end": "23:59",
-        "activity": "Next Day Tasks"
-      }
-    ],
-    "Tuesday": [
-      {
-        "id": "b_3d6a83f15ab2",
-        "start": "06:00",
-        "end": "08:00",
-        "activity": "Path + Breakfast"
-      },
-      {
-        "id": "b_baf796a5b5cf",
-        "start": "08:00",
-        "end": "09:00",
-        "activity": "Lec-EE320"
-      },
-      {
-        "id": "b_97a45f8c7a87",
-        "start": "09:00",
         "end": "10:00",
-        "activity": "Course Rev"
+        "activity": "Breakfast+Bath"
       },
       {
-        "id": "b_9849db8a2b03",
+        "id": "b_a1b2c3d4e503",
         "start": "10:00",
         "end": "13:00",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_f6009de356c0",
+        "id": "b_a1b2c3d4e504",
         "start": "13:00",
-        "end": "14:00",
+        "end": "15:00",
         "activity": "Lunch"
       },
       {
-        "id": "b_c71966aef4dd",
-        "start": "14:00",
-        "end": "15:15",
-        "activity": "Lec-CS778"
-      },
-      {
-        "id": "b_34e08151d3ab",
-        "start": "15:15",
-        "end": "17:00",
-        "activity": "Course Rev"
-      },
-      {
-        "id": "b_e49787bcdb41",
-        "start": "17:00",
+        "id": "b_a1b2c3d4e505",
+        "start": "15:00",
         "end": "18:00",
-        "activity": "Tut-EE370"
-      },
-      {
-        "id": "b_2abb66c60f32",
-        "start": "18:00",
-        "end": "19:00",
-        "activity": "Relax + Exercise"
-      },
-      {
-        "id": "b_228e8beaeb92",
-        "start": "19:00",
-        "end": "20:30",
-        "activity": "Path + G.S."
-      },
-      {
-        "id": "b_c7fda57ada0c",
-        "start": "20:30",
-        "end": "22:30",
-        "activity": "Current Affairs"
-      },
-      {
-        "id": "b_4e5f6e6fa28d",
-        "start": "22:30",
-        "end": "23:45",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_466d5b451d6d",
-        "start": "23:45",
+        "id": "b_a1b2c3d4e506",
+        "start": "18:00",
+        "end": "19:00",
+        "activity": "Rehraas + Exercise"
+      },
+      {
+        "id": "b_a1b2c3d4e507",
+        "start": "19:00",
+        "end": "21:00",
+        "activity": "UPSC Prep"
+      },
+      {
+        "id": "b_a1b2c3d4e508",
+        "start": "21:00",
+        "end": "22:00",
+        "activity": "Dinner+Sukhasan"
+      },
+      {
+        "id": "b_a1b2c3d4e509",
+        "start": "22:00",
         "end": "23:59",
-        "activity": "Next Day Tasks"
+        "activity": "Current Affairs"
+      }
+    ],
+    "Tuesday": [
+      {
+        "id": "b_b1b2c3d4e501",
+        "start": "06:00",
+        "end": "08:00",
+        "activity": "Path"
+      },
+      {
+        "id": "b_b1b2c3d4e502",
+        "start": "08:00",
+        "end": "10:00",
+        "activity": "Breakfast+Bath"
+      },
+      {
+        "id": "b_b1b2c3d4e503",
+        "start": "10:00",
+        "end": "13:00",
+        "activity": "UPSC Prep"
+      },
+      {
+        "id": "b_b1b2c3d4e504",
+        "start": "13:00",
+        "end": "15:00",
+        "activity": "Lunch"
+      },
+      {
+        "id": "b_b1b2c3d4e505",
+        "start": "15:00",
+        "end": "18:00",
+        "activity": "UPSC Prep"
+      },
+      {
+        "id": "b_b1b2c3d4e506",
+        "start": "18:00",
+        "end": "19:00",
+        "activity": "Rehraas + Exercise"
+      },
+      {
+        "id": "b_b1b2c3d4e507",
+        "start": "19:00",
+        "end": "21:00",
+        "activity": "UPSC Prep"
+      },
+      {
+        "id": "b_b1b2c3d4e508",
+        "start": "21:00",
+        "end": "22:00",
+        "activity": "Dinner+Sukhasan"
+      },
+      {
+        "id": "b_b1b2c3d4e509",
+        "start": "22:00",
+        "end": "23:59",
+        "activity": "Current Affairs"
       }
     ],
     "Wednesday": [
       {
-        "id": "b_be4a7e57dd60",
+        "id": "b_c1b2c3d4e501",
         "start": "06:00",
         "end": "08:00",
-        "activity": "Path + Breakfast"
+        "activity": "Path"
       },
       {
-        "id": "b_42507504149d",
+        "id": "b_c1b2c3d4e502",
         "start": "08:00",
-        "end": "09:00",
-        "activity": "Lec-EE320"
+        "end": "10:00",
+        "activity": "Breakfast+Bath"
       },
       {
-        "id": "b_fde6b88311da",
-        "start": "09:00",
-        "end": "11:00",
-        "activity": "Course Rev + Assign"
-      },
-      {
-        "id": "b_d5954e2eac9e",
-        "start": "11:00",
-        "end": "12:00",
-        "activity": "Lec-EE370"
-      },
-      {
-        "id": "b_271830306c60",
-        "start": "12:00",
+        "id": "b_c1b2c3d4e503",
+        "start": "10:00",
         "end": "13:00",
-        "activity": "Lec-EE200"
+        "activity": "UPSC Prep"
       },
       {
-        "id": "b_f4025a686e74",
+        "id": "b_c1b2c3d4e504",
         "start": "13:00",
-        "end": "14:00",
+        "end": "15:00",
         "activity": "Lunch"
       },
       {
-        "id": "b_589fa57e69c0",
-        "start": "14:00",
-        "end": "17:00",
+        "id": "b_c1b2c3d4e505",
+        "start": "15:00",
+        "end": "18:00",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_3ef3bb6f1a44",
-        "start": "17:00",
-        "end": "18:00",
-        "activity": "Lec-PHI441"
-      },
-      {
-        "id": "b_36a38a8a18ba",
+        "id": "b_c1b2c3d4e506",
         "start": "18:00",
         "end": "19:00",
-        "activity": "Relax + Exercise"
+        "activity": "Rehraas + Exercise"
       },
       {
-        "id": "b_2f15ea9a0bda",
+        "id": "b_c1b2c3d4e507",
         "start": "19:00",
-        "end": "20:30",
-        "activity": "Path + G.S."
-      },
-      {
-        "id": "b_4fafb01bec81",
-        "start": "20:30",
-        "end": "22:30",
-        "activity": "Current Affairs"
-      },
-      {
-        "id": "b_368e4bccfcd6",
-        "start": "22:30",
-        "end": "23:45",
+        "end": "21:00",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_12c307bad517",
-        "start": "23:45",
+        "id": "b_c1b2c3d4e508",
+        "start": "21:00",
+        "end": "22:00",
+        "activity": "Dinner+Sukhasan"
+      },
+      {
+        "id": "b_c1b2c3d4e509",
+        "start": "22:00",
         "end": "23:59",
-        "activity": "Next Day Tasks"
+        "activity": "Current Affairs"
       }
     ],
     "Thursday": [
       {
-        "id": "b_294d1aa62434",
+        "id": "b_d1b2c3d4e501",
         "start": "06:00",
         "end": "08:00",
-        "activity": "Path + Breakfast"
+        "activity": "Path"
       },
       {
-        "id": "b_269d0f07afc9",
+        "id": "b_d1b2c3d4e502",
         "start": "08:00",
-        "end": "09:00",
-        "activity": "Lec-EE320"
+        "end": "10:00",
+        "activity": "Breakfast+Bath"
       },
       {
-        "id": "b_94d466634086",
-        "start": "09:00",
-        "end": "11:00",
+        "id": "b_d1b2c3d4e503",
+        "start": "10:00",
+        "end": "13:00",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_f04d55685a12",
-        "start": "11:00",
-        "end": "12:00",
-        "activity": "Course Rev"
-      },
-      {
-        "id": "b_e79a7ae40845",
-        "start": "12:00",
-        "end": "13:00",
-        "activity": "Tut-EE200"
-      },
-      {
-        "id": "b_e7724741cf1c",
+        "id": "b_d1b2c3d4e504",
         "start": "13:00",
-        "end": "14:00",
+        "end": "15:00",
         "activity": "Lunch"
       },
       {
-        "id": "b_b30de25c36ad",
-        "start": "14:00",
-        "end": "15:15",
-        "activity": "Lec-CS350"
-      },
-      {
-        "id": "b_607891d004dd",
-        "start": "15:15",
+        "id": "b_d1b2c3d4e505",
+        "start": "15:00",
         "end": "18:00",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_213632d231ec",
+        "id": "b_d1b2c3d4e506",
         "start": "18:00",
         "end": "19:00",
-        "activity": "Relax + Exercise"
+        "activity": "Rehraas + Exercise"
       },
       {
-        "id": "b_13328d233dcb",
+        "id": "b_d1b2c3d4e507",
         "start": "19:00",
-        "end": "20:30",
-        "activity": "Path + G.S."
-      },
-      {
-        "id": "b_c71fbe7c5c7e",
-        "start": "20:30",
-        "end": "22:30",
-        "activity": "Current Affairs"
-      },
-      {
-        "id": "b_aba70d055f33",
-        "start": "22:30",
-        "end": "23:45",
+        "end": "21:00",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_52c9f5d23ac5",
-        "start": "23:45",
+        "id": "b_d1b2c3d4e508",
+        "start": "21:00",
+        "end": "22:00",
+        "activity": "Dinner+Sukhasan"
+      },
+      {
+        "id": "b_d1b2c3d4e509",
+        "start": "22:00",
         "end": "23:59",
-        "activity": "Next Day Tasks"
+        "activity": "Current Affairs"
       }
     ],
     "Friday": [
       {
-        "id": "b_8e67464e7351",
+        "id": "b_e1b2c3d4e501",
         "start": "06:00",
         "end": "08:00",
-        "activity": "Path + Breakfast"
+        "activity": "Path"
       },
       {
-        "id": "b_eefa74b1b792",
+        "id": "b_e1b2c3d4e502",
         "start": "08:00",
-        "end": "11:00",
+        "end": "10:00",
+        "activity": "Breakfast+Bath"
+      },
+      {
+        "id": "b_e1b2c3d4e503",
+        "start": "10:00",
+        "end": "13:00",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_e04a7188f7ce",
-        "start": "11:00",
-        "end": "12:00",
-        "activity": "Lec-EE370"
-      },
-      {
-        "id": "b_a789f47648e6",
-        "start": "12:00",
-        "end": "13:00",
-        "activity": "Lec-EE200"
-      },
-      {
-        "id": "b_6b4781c19012",
+        "id": "b_e1b2c3d4e504",
         "start": "13:00",
-        "end": "14:00",
+        "end": "15:00",
         "activity": "Lunch"
       },
       {
-        "id": "b_56236ab939d6",
-        "start": "14:00",
-        "end": "15:00",
-        "activity": "Course Rev"
-      },
-      {
-        "id": "b_75d095eb2565",
+        "id": "b_e1b2c3d4e505",
         "start": "15:00",
-        "end": "16:00",
-        "activity": "Tut-EE320"
-      },
-      {
-        "id": "b_c450f95c7589",
-        "start": "16:00",
-        "end": "17:00",
-        "activity": "Free Time"
-      },
-      {
-        "id": "b_a5a44e2ecd69",
-        "start": "17:00",
         "end": "18:00",
-        "activity": "Lec-PHI441"
-      },
-      {
-        "id": "b_8fc0c19253f4",
-        "start": "18:00",
-        "end": "19:00",
-        "activity": "Relax + Exercise"
-      },
-      {
-        "id": "b_1849b7826369",
-        "start": "19:00",
-        "end": "20:30",
-        "activity": "Path + G.S."
-      },
-      {
-        "id": "b_078cb5c9e892",
-        "start": "20:30",
-        "end": "22:30",
-        "activity": "Current Affairs"
-      },
-      {
-        "id": "b_b97a80cd3900",
-        "start": "22:30",
-        "end": "23:45",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_5a0106a7a8e6",
-        "start": "23:45",
+        "id": "b_e1b2c3d4e506",
+        "start": "18:00",
+        "end": "19:00",
+        "activity": "Rehraas + Exercise"
+      },
+      {
+        "id": "b_e1b2c3d4e507",
+        "start": "19:00",
+        "end": "21:00",
+        "activity": "UPSC Prep"
+      },
+      {
+        "id": "b_e1b2c3d4e508",
+        "start": "21:00",
+        "end": "22:00",
+        "activity": "Dinner+Sukhasan"
+      },
+      {
+        "id": "b_e1b2c3d4e509",
+        "start": "22:00",
         "end": "23:59",
-        "activity": "Next Day Tasks"
+        "activity": "Current Affairs"
       }
     ],
     "Saturday": [
       {
-        "id": "b_8550457006d1",
+        "id": "b_f1b2c3d4e501",
         "start": "06:00",
-        "end": "08:30",
-        "activity": "Path + Breakfast"
+        "end": "08:00",
+        "activity": "Path"
       },
       {
-        "id": "b_8f3846094e18",
-        "start": "08:30",
-        "end": "11:00",
+        "id": "b_f1b2c3d4e502",
+        "start": "08:00",
+        "end": "10:00",
+        "activity": "Breakfast+Bath"
+      },
+      {
+        "id": "b_f1b2c3d4e503",
+        "start": "10:00",
+        "end": "13:00",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_aca986b8f517",
-        "start": "11:00",
-        "end": "13:00",
-        "activity": "Courses"
-      },
-      {
-        "id": "b_ba1bdf0d2613",
+        "id": "b_f1b2c3d4e504",
         "start": "13:00",
         "end": "15:00",
-        "activity": "Bath + Lunch"
+        "activity": "Lunch"
       },
       {
-        "id": "b_defd4cfd45d4",
+        "id": "b_f1b2c3d4e505",
         "start": "15:00",
         "end": "18:00",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_bc99e5421cfd",
+        "id": "b_f1b2c3d4e506",
         "start": "18:00",
         "end": "19:00",
-        "activity": "Relax + Exercise"
+        "activity": "Rehraas + Exercise"
       },
       {
-        "id": "b_94ffe7710a7f",
+        "id": "b_f1b2c3d4e507",
         "start": "19:00",
-        "end": "20:30",
-        "activity": "Path + G.S."
+        "end": "21:00",
+        "activity": "UPSC Prep"
       },
       {
-        "id": "b_d101f2cc9099",
-        "start": "20:30",
-        "end": "22:30",
-        "activity": "Current Affairs"
+        "id": "b_f1b2c3d4e508",
+        "start": "21:00",
+        "end": "22:00",
+        "activity": "Dinner+Sukhasan"
       },
       {
-        "id": "b_430f4606ff18",
-        "start": "22:30",
-        "end": "23:45",
-        "activity": "Course Rev"
-      },
-      {
-        "id": "b_ac0df8271506",
-        "start": "23:45",
+        "id": "b_f1b2c3d4e509",
+        "start": "22:00",
         "end": "23:59",
-        "activity": "Next Day Tasks"
+        "activity": "Current Affairs"
       }
     ],
     "Sunday": [
       {
-        "id": "b_994ac3a2ccd8",
+        "id": "b_01b2c3d4e501",
         "start": "06:00",
-        "end": "08:30",
-        "activity": "Path + Breakfast"
+        "end": "08:00",
+        "activity": "Path"
       },
       {
-        "id": "b_604282c25dad",
-        "start": "08:30",
-        "end": "11:00",
+        "id": "b_01b2c3d4e502",
+        "start": "08:00",
+        "end": "10:00",
+        "activity": "Driving Practice+Breakfast+Bath"
+      },
+      {
+        "id": "b_01b2c3d4e503",
+        "start": "10:00",
+        "end": "13:00",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_590732b2aad4",
-        "start": "11:00",
-        "end": "13:00",
-        "activity": "Courses"
-      },
-      {
-        "id": "b_cb2f1f14d504",
+        "id": "b_01b2c3d4e504",
         "start": "13:00",
-        "end": "14:00",
+        "end": "15:00",
         "activity": "Lunch"
       },
       {
-        "id": "b_b1964c20ccd0",
-        "start": "14:00",
-        "end": "15:00",
-        "activity": "1hr sleep"
-      },
-      {
-        "id": "b_bf3f6d5d3ce7",
+        "id": "b_01b2c3d4e505",
         "start": "15:00",
         "end": "18:00",
         "activity": "UPSC Prep"
       },
       {
-        "id": "b_4c6605de7b45",
+        "id": "b_01b2c3d4e506",
         "start": "18:00",
         "end": "19:00",
-        "activity": "Relax + Exercise"
+        "activity": "Rehraas + Exercise"
       },
       {
-        "id": "b_dfdb0524e7cf",
+        "id": "b_01b2c3d4e507",
         "start": "19:00",
-        "end": "20:30",
-        "activity": "Path + G.S."
+        "end": "21:00",
+        "activity": "UPSC Prep"
       },
       {
-        "id": "b_dee8ce37188a",
-        "start": "20:30",
-        "end": "22:30",
-        "activity": "Current Affairs"
+        "id": "b_01b2c3d4e508",
+        "start": "21:00",
+        "end": "22:00",
+        "activity": "Dinner+Sukhasan"
       },
       {
-        "id": "b_d89c3c70d30d",
-        "start": "22:30",
-        "end": "23:45",
-        "activity": "Courses"
-      },
-      {
-        "id": "b_56261181cb8e",
-        "start": "23:45",
+        "id": "b_01b2c3d4e509",
+        "start": "22:00",
         "end": "23:59",
-        "activity": "Next Day Tasks"
+        "activity": "Current Affairs"
       }
     ]
   },
-  "exam_dates": [
-    {
-      "label": "Mid Semester Exam Starts",
-      "date": "2026-09-13"
-    },
-    {
-      "label": "End Semester Exam Starts",
-      "date": "2026-11-16"
-    }
-  ],
+  "exam_dates": [],
   "daily_logs": {
     "2026-09-07": {
       "planned_blocks": [
