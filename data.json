@@ -254,33 +254,18 @@
     }
   },
   "monthly_plan": {
-    "August": [
-      "Geography",
-      "Environment"
-    ],
-    "September": [
-      "Economy",
-      "Polity"
-    ],
-    "October": [
-      "Polity"
-    ],
-    "November": [
-      "History"
-    ],
     "December": [
-      "History",
-      "Optional"
+      "Geography",
+      "Economics"
     ],
     "January": [
-      "IR_Governance_Ethics",
-      "Optional"
+      "Polity"
     ],
     "February": [
-      "Prelims Revision + Tests"
+      "History"
     ],
     "March": [
-      "Prelims Revision + Tests"
+      "History"
     ],
     "April": [
       "Prelims Revision + Tests"
