@@ -780,9 +780,11 @@
         "b_b1b2c3d4e508",
         "b_b1b2c3d4e509"
       ],
-      "completed_blocks": [],
+      "completed_blocks": [
+        "b_b1b2c3d4e509"
+      ],
       "notes": "",
-      "current_affairs_studied": false
+      "current_affairs_studied": true
     }
   },
   "review_history": [],
