@@ -697,7 +697,8 @@
         "b_e61f8471f2b5",
         "b_07b837c53c06"
       ],
-      "notes": ""
+      "notes": "",
+      "current_affairs_studied": false
     },
     "2026-10-29": {
       "planned_blocks": [
@@ -716,7 +717,8 @@
         "b_52c9f5d23ac5"
       ],
       "completed_blocks": [],
-      "notes": ""
+      "notes": "",
+      "current_affairs_studied": false
     },
     "2026-12-18": {
       "planned_blocks": [
@@ -731,7 +733,8 @@
         "b_e1b2c3d4e509"
       ],
       "completed_blocks": [],
-      "notes": ""
+      "notes": "",
+      "current_affairs_studied": false
     },
     "2026-12-21": {
       "planned_blocks": [
@@ -746,7 +749,8 @@
         "b_a1b2c3d4e509"
       ],
       "completed_blocks": [],
-      "notes": ""
+      "notes": "",
+      "current_affairs_studied": false
     },
     "2026-12-23": {
       "planned_blocks": [
@@ -761,7 +765,8 @@
         "b_c1b2c3d4e509"
       ],
       "completed_blocks": [],
-      "notes": ""
+      "notes": "",
+      "current_affairs_studied": false
     },
     "2026-12-29": {
       "planned_blocks": [
@@ -776,8 +781,10 @@
         "b_b1b2c3d4e509"
       ],
       "completed_blocks": [],
-      "notes": ""
+      "notes": "",
+      "current_affairs_studied": false
     }
   },
-  "review_history": []
+  "review_history": [],
+  "current_affairs_tracking_start": "2026-12-29"
 }
